@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Roshan Rishav — software engineer. Waterloo CS, formerly Coinbase and data.world, now building at Dora.">
+  <meta name="author" content="Roshan Rishav">
+  <meta name="theme-color" content="#0F1420">
+  <title>Roshan Rishav</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/alt.css">
+</head>
+
+<body>
+  <a class="skip" href="#path">Skip to experience</a>
+
+  <header class="top">
+    <a class="mark" href="#">RR</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#path">Path</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow reveal" style="--i:0">
+        <span class="dot" aria-hidden="true"></span>
+        Currently building at <a href="https://agentdora.ai" target="_blank" rel="noopener">Dora</a>
+      </p>
+
+      <h1 class="name reveal" style="--i:1">
+        Roshan<br>Rishav
+      </h1>
+
+      <p class="lede reveal" style="--i:2">
+        Software engineer. I like shipping the boring, load‑bearing parts of a product well:
+        data pipelines, payment history, the page everyone actually lands on.
+      </p>
+
+      <ul class="links reveal" style="--i:3">
+        <li><a href="https://github.com/RoshanRIshav" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/rrishav/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        <li><a href="mailto:roshan.rishav20@gmail.com">Email</a></li>
+      </ul>
+    </section>
+
+    <!-- Path -->
+    <section class="path" id="path">
+      <div class="path-head">
+        <h2>The path so far</h2>
+        <p class="sub">Four cities, one degree, a handful of teams I learned a lot from.</p>
+      </div>
+
+      <ol class="stops">
+        <li class="stop">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="stop-meta">
+            <span class="when">2024 —</span>
+            <span class="where">Remote</span>
+          </div>
+          <div class="stop-body">
+            <h3>Dora <span class="role">Founding engineer</span></h3>
+            <p>Building agents that do real work inside real codebases. Ask me about it.</p>
+          </div>
+        </li>
+
+        <li class="stop">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="stop-meta">
+            <span class="when">2019 – 2020</span>
+            <span class="where">San Francisco</span>
+          </div>
+          <div class="stop-body">
+            <h3>Coinbase <span class="role">Software engineer, Custody</span></h3>
+            <p>Designed the portfolio‑history service (Ruby, Postgres) that gives users consolidated historical balances across every asset, and the React charts on top of it. Later led the Custody website redesign and stood up its first React Native app.</p>
+          </div>
+        </li>
+
+        <li class="stop">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="stop-meta">
+            <span class="when">2018</span>
+            <span class="where">Austin</span>
+          </div>
+          <div class="stop-body">
+            <h3>data.world <span class="role">Software engineer</span></h3>
+            <p>Rebuilt the import/export flow — the most‑used feature on the app — and shipped native Box, Dropbox and Plotly integrations. Built the CMS that runs every static page on the site.</p>
+          </div>
+        </li>
+
+        <li class="stop">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="stop-meta">
+            <span class="when">2016 – 2017</span>
+            <span class="where">Toronto</span>
+          </div>
+          <div class="stop-body">
+            <h3>IBI Group &amp; TVO <span class="role">Software engineer</span></h3>
+            <p>A real‑time geolocation service that pulls live CCTV feeds for any coordinates, still in use by emergency response. Before that, test automation for a learning game used by 20K+ students across Ontario.</p>
+          </div>
+        </li>
+
+        <li class="stop">
+          <span class="pin pin-origin" aria-hidden="true"></span>
+          <div class="stop-meta">
+            <span class="when">2016 – 2020</span>
+            <span class="where">Waterloo</span>
+          </div>
+          <div class="stop-body">
+            <h3>University of Waterloo <span class="role">B. Computer Science</span></h3>
+            <p>Networks, databases, security, applied cryptography, operating systems. Six co‑op terms — that's where the rest of this list comes from.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <h2>Say hi</h2>
+      <p>Open to interesting problems and good conversations. The fastest way to reach me is email.</p>
+      <a class="cta" href="mailto:roshan.rishav20@gmail.com">roshan.rishav20@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Roshan Rishav</span>
+    <span>Open source — <a href="https://github.com/RoshanRIshav/portfolio" target="_blank" rel="noopener">fork it</a></span>
+  </footer>
+
+  <script>
+    // Draw the route as it scrolls into view; reveal each stop once.
+    (function () {
+      if (!('IntersectionObserver' in window)) return;
+      var stops = document.querySelectorAll('.stop');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -12% 0px', threshold: 0.2 });
+      stops.forEach(function (s) { io.observe(s); });
+    })();
+  </script>
+</body>
+</html>
